@@ -1,0 +1,11 @@
+@Module6_StudentDirectoryAPI_HostAddress = http://localhost:5136
+
+GET {{Module6_StudentDirectoryAPI_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{Module6_StudentDirectoryAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
